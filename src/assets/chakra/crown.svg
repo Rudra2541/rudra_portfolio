@@ -1,0 +1,82 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <!-- Outer Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="190"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.35"
+  />
+
+  <!-- Layered Expansive Circles -->
+  <circle
+    cx="256"
+    cy="256"
+    r="150"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.3"
+  />
+
+  <circle
+    cx="256"
+    cy="256"
+    r="110"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.25"
+  />
+
+  <!-- Radial Geometry -->
+  <path
+    d="M256 96 L256 416"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.25"
+  />
+
+  <path
+    d="M96 256 L416 256"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.25"
+  />
+
+  <path
+    d="M146 146 L366 366"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.25"
+  />
+
+  <path
+    d="M366 146 L146 366"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.25"
+  />
+
+  <!-- Inner Lotus-like Ring -->
+  <circle
+    cx="256"
+    cy="256"
+    r="55"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.4"
+  />
+
+  <!-- Core -->
+  <circle
+    cx="256"
+    cy="256"
+    r="10"
+    fill="white"
+    opacity="0.8"
+  />
+</svg>

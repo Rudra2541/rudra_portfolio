@@ -1,0 +1,67 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <!-- Outer Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="185"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.35"
+  />
+
+  <!-- Layered Eye Geometry -->
+  <ellipse
+    cx="256"
+    cy="256"
+    rx="140"
+    ry="90"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+  />
+
+  <ellipse
+    cx="256"
+    cy="256"
+    rx="95"
+    ry="55"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+  />
+
+  <!-- Diamond Perception Layer -->
+  <rect
+    x="196"
+    y="196"
+    width="120"
+    height="120"
+    transform="rotate(45 256 256)"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.3"
+  />
+
+  <!-- Inner Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="42"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.45"
+  />
+
+  <!-- Core -->
+  <circle
+    cx="256"
+    cy="256"
+    r="10"
+    fill="white"
+    opacity="0.8"
+  />
+</svg>

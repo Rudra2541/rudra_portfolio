@@ -1,0 +1,69 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <!-- Outer Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="185"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.35"
+  />
+
+  <!-- Inner Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="135"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.3"
+  />
+
+  <!-- Horizontal Resonance Lines -->
+  <path
+    d="M140 210 Q256 160 372 210"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+    fill="none"
+  />
+
+  <path
+    d="M140 256 Q256 306 372 256"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+    fill="none"
+  />
+
+  <path
+    d="M140 302 Q256 252 372 302"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+    fill="none"
+  />
+
+  <!-- Core Geometry -->
+  <circle
+    cx="256"
+    cy="256"
+    r="50"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.45"
+  />
+
+  <!-- Center -->
+  <circle
+    cx="256"
+    cy="256"
+    r="8"
+    fill="white"
+    opacity="0.8"
+  />
+</svg>

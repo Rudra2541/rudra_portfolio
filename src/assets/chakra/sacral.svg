@@ -1,0 +1,85 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <!-- Outer Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="190"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.35"
+  />
+
+  <!-- Inner Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="145"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.3"
+  />
+
+  <!-- Flowing Petals -->
+  <ellipse
+    cx="256"
+    cy="170"
+    rx="45"
+    ry="90"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.4"
+  />
+
+  <ellipse
+    cx="256"
+    cy="342"
+    rx="45"
+    ry="90"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.4"
+  />
+
+  <ellipse
+    cx="170"
+    cy="256"
+    rx="90"
+    ry="45"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.4"
+  />
+
+  <ellipse
+    cx="342"
+    cy="256"
+    rx="90"
+    ry="45"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.4"
+  />
+
+  <!-- Core Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="50"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.5"
+  />
+
+  <!-- Center -->
+  <circle
+    cx="256"
+    cy="256"
+    r="8"
+    fill="white"
+    opacity="0.8"
+  />
+</svg>

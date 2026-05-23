@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <!-- Outer Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="190"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.4"
+  />
+
+  <!-- Inner Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="150"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.3"
+  />
+
+  <!-- Grounded Square -->
+  <rect
+    x="156"
+    y="156"
+    width="200"
+    height="200"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.5"
+  />
+
+  <!-- Diamond -->
+  <rect
+    x="186"
+    y="186"
+    width="140"
+    height="140"
+    transform="rotate(45 256 256)"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+  />
+
+  <!-- Core -->
+  <circle
+    cx="256"
+    cy="256"
+    r="8"
+    fill="white"
+    opacity="0.8"
+  />
+</svg>

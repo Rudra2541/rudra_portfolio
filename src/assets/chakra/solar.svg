@@ -1,0 +1,79 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  fill="none"
+>
+  <!-- Outer Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="185"
+    stroke="white"
+    stroke-width="3"
+    opacity="0.35"
+  />
+
+  <!-- Inner Circle -->
+  <circle
+    cx="256"
+    cy="256"
+    r="130"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.3"
+  />
+
+  <!-- Radiating Triangles -->
+  <polygon
+    points="256,110 280,180 232,180"
+    stroke="white"
+    stroke-width="2"
+    fill="none"
+    opacity="0.4"
+  />
+
+  <polygon
+    points="402,256 332,280 332,232"
+    stroke="white"
+    stroke-width="2"
+    fill="none"
+    opacity="0.4"
+  />
+
+  <polygon
+    points="256,402 280,332 232,332"
+    stroke="white"
+    stroke-width="2"
+    fill="none"
+    opacity="0.4"
+  />
+
+  <polygon
+    points="110,256 180,280 180,232"
+    stroke="white"
+    stroke-width="2"
+    fill="none"
+    opacity="0.4"
+  />
+
+  <!-- Diamond -->
+  <rect
+    x="196"
+    y="196"
+    width="120"
+    height="120"
+    transform="rotate(45 256 256)"
+    stroke="white"
+    stroke-width="2"
+    opacity="0.35"
+  />
+
+  <!-- Center -->
+  <circle
+    cx="256"
+    cy="256"
+    r="10"
+    fill="white"
+    opacity="0.8"
+  />
+</svg>
